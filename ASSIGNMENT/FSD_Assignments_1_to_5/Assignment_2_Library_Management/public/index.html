@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="brand">Book<span>Desk</span></div><p>Library Management System</p></header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">YOUR DIGITAL LIBRARY</p><h1>Manage your books<br>in one place.</h1><p class="sub">Add, update, explore and remove book records with ease.</p></div>
+      <div class="book-art">📚</div>
+    </section>
+    <section class="panel">
+      <div class="section-heading"><div><p class="eyebrow">COLLECTION</p><h2>Book records</h2></div><span id="bookCount" class="count">0 books</span></div>
+      <form id="bookForm" class="form-grid">
+        <input type="hidden" id="bookId">
+        <label>Book title<input id="title" placeholder="e.g. Atomic Habits" required></label>
+        <label>Author<input id="author" placeholder="Author name" required></label>
+        <label>Category<input id="category" placeholder="e.g. Self-help" required></label>
+        <label>Published year<input id="year" type="number" min="0" max="2100" placeholder="2024" required></label>
+        <div class="form-actions"><button type="submit" id="saveBtn">＋ Add book</button><button type="button" id="cancelBtn" class="secondary hidden">Cancel edit</button></div>
+      </form>
+      <div id="message" role="status"></div>
+      <div class="table-wrap"><table><thead><tr><th>Book</th><th>Author</th><th>Category</th><th>Year</th><th>Actions</th></tr></thead><tbody id="bookList"></tbody></table></div>
+    </section>
+  </main>
+  <footer>BookDesk · Simple library, smarter records</footer>
+  <script src="app.js"></script>
+</body>
+</html>
